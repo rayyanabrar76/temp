@@ -1,0 +1,62 @@
+ORBITAL — NEXT.JS + REACT THREE FIBER TEMPLATE
+License Agreement
+
+Copyright (c) 2026. All rights reserved.
+
+By purchasing this template you agree to the following terms:
+
+────────────────────────────────────────
+SINGLE USE LICENSE ($79)
+────────────────────────────────────────
+
+You MAY:
+- Use this template for ONE personal or commercial project
+- Modify the code, design, and content as needed
+- Deploy the project to any hosting platform
+- Use it to build a product you sell (SaaS, app, service)
+
+You MAY NOT:
+- Resell, redistribute, or share the original template files
+- Use this template on more than one end project
+- Sub-license or transfer this license to another person
+- Claim the template as your own original work
+- Use it for client work on behalf of a third party
+  (purchase the Extended License for that)
+
+────────────────────────────────────────
+EXTENDED LICENSE ($149)
+────────────────────────────────────────
+
+All rights of the Single Use License, plus:
+
+You MAY:
+- Use this template for unlimited client projects
+- Build and deliver projects to paying clients
+- Use across multiple end products
+
+You MAY NOT:
+- Resell or redistribute the original template files
+- Claim the template as your own original work
+
+────────────────────────────────────────
+THIRD-PARTY LICENSES
+────────────────────────────────────────
+
+This template includes open-source software. Their respective
+licenses apply and are not affected by this agreement:
+
+- Three.js — MIT License (https://threejs.org)
+- React Three Fiber — MIT License
+- Framer Motion — MIT License
+- Lenis — MIT License
+- Fonts — Open Font License (Google Fonts)
+- GSAP — GreenSock Standard License (https://gsap.com/licensing)
+
+────────────────────────────────────────
+DISCLAIMER
+────────────────────────────────────────
+
+This template is provided "as is" without warranty of any kind.
+The author is not liable for any damages arising from its use.
+
+────────────────────────────────────────
